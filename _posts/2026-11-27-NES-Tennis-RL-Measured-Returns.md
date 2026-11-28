@@ -1,5 +1,6 @@
 ---
 layout: post
+title: "NES Tennis RL Measured Returns"
 date: 2026-11-27 00:00:00 -0500
 description: "Background from the previous article - a watchdog was pausing most NES Tennis training episodes at frame 300. Removing the pause moved the value loss, but the earlier policy did not play: it stood still or mashed buttons, served only by accident and never returned a CPU shot. Serve/return priming doubled measured returns, and a label-shuffle control reproduced the gain."
 image: /assets/previews/tennis-returns.gif
